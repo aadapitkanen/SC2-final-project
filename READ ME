@@ -1,0 +1,8 @@
+COMPILATION INSTRUCTIONS
+
+The source code is in the file final.f90, and one of the modules needed for running the program is in the file mtfort90.f90
+
+On Linux write to the terminal the following:
+
+gfortran mtfort90.f90 final.f90
+
